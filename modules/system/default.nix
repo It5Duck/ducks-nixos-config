@@ -7,6 +7,7 @@ in
   # Bootloader (hardware config handles mount point)
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;
+  boot.kernelParams = [ "libata.force=noncq" ];
 
   nixpkgs.config.allowUnfree = true;
   time.timeZone = vars.timeZone;
@@ -24,16 +25,15 @@ in
     LC_TIME = "hu_HU.UTF-8";
   };
 
-  nix.gc = {
-    automatic = true;
-    dates = "daily";
-    options = "--delete-older-than 9d";
-  };
-
   networking.networkmanager.enable = true;
   networking.hostName = vars.hostName;
 
   nix = {
+    gc = {
+      automatic = true;
+      dates = "weekly";
+      options = "--delete-older-than 8d";
+    };
     settings = {
       auto-optimise-store = true;
 

@@ -4,7 +4,7 @@
 {
   home.username = "soma";
   home.homeDirectory = "/home/soma";
-  home.stateVersion = "25.05"; # Matches your system version usually
+  home.stateVersion = "25.05";
 
   imports = [
     ./neovim.nix
