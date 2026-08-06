@@ -17,10 +17,20 @@
     tmux
     htop
     fastfetch
-    vesktop
     spotify
-    libreoffice
+    high-tide
+    cava
+    cavasik
+    onlyoffice-desktopeditors
     vlc
+    librewolf
+    tree
+    xournalpp
+    localsend
+    virt-manager
+    jdk25
+    caligula
+    open-webui
   ];
 
   programs.obs-studio = {
@@ -58,6 +68,9 @@
 
       #Completion
       autoload -Uz compinit && compinit
+
+      eval "$(direnv hook zsh)"
+      export DIRENV_LOG_FORMAT=""
     '';
 
     shellAliases = {
@@ -67,42 +80,45 @@
   };
 
   # Git
-programs.git = {
-    enable = true;
+  programs.git = {
+      enable = true;
 
-    settings = {
-      user = {
-        name = "It5Duck";
-        email = "itswildduck@gmail.com";
-      };
-    };
-  };
-
-  # Alacritty
-  programs.alacritty = {
-    enable = true;
-    settings = {
-      window = {
-        opacity = 0.9;
-        padding = { x = 8; y = 8; };
-      };
-      font = {
-        normal = { family = "Cascadia Code"; style = "Regular"; };
-        size = 12.0;
-      };
-      colors = {
-        primary = {
-          background = "0x1e1e2e";
-          foreground = "0xcdd6f4";
+      settings = {
+        user = {
+          name = "It5Duck";
+          email = "itswildduck@gmail.com";
         };
       };
+    };
+
+  # Kitty
+  programs.kitty = {
+  enable = true;
+
+  font = {
+    name = "Cascadia Code";
+    size = 12;
+  };
+
+  settings = {
+    # Window settings
+    background_opacity = "0.9";
+    window_padding_width = 8;
+
+    # Colors
+    background = "#1e1e2e";
+    foreground = "#cdd6f4";
+
+    # Disable "Are you sure you want to close?" prompt
+    confirm_os_window_close = 0;
     };
   };
 
   # Session Variables
   home.sessionVariables = {
     EDITOR = "vscodium";
-    TERM = "alacritty";
-    BROWSER = "firefox";
+    TERM = "kitty";
+    BROWSER = "librewolf";
+    NIXOS_OZONE_WL = "1";
   };
 }

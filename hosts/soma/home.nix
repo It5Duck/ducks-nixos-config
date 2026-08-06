@@ -6,6 +6,11 @@
   home.username = "soma";
   home.homeDirectory = "/home/soma";
 
+  # Import your main configuration file here
+  imports = [
+    ./soma.nix
+  ];
+
   # This value determines the Home Manager release that your configuration is
   # compatible with. This helps avoid breakage when a new Home Manager release
   # introduces backwards incompatible changes.
@@ -68,47 +73,8 @@
   # or
   #
   #  /etc/profiles/per-user/soma/etc/profile.d/hm-session-vars.sh
-  #
-  home.sessionVariables = {
-    EDITOR = "vscodium";
-    TERM = "alacritty";
-    BROWSER = "firefox";
-  };
 
   # Let Home Manager install and manage itself.
   programs.home-manager.enable = true;
-
-  programs.alacritty = {
-      enable = true;
-
-      settings = {
-        window = {
-          opacity = 0.9;
-          padding = { x = 8; y = 8; };
-        };
-
-        font = {
-          normal = { family = "Cascadia Code"; style = "Regular"; };
-          size = 12.0;
-        };
-
-        colors = {
-          primary = {
-            background = "0x1e1e2e";
-            foreground = "0xcdd6f4";
-          };
-          normal = {
-            black = "0x45475a";
-            red = "0xf38ba8";
-            green = "0xa6e3a1";
-            yellow = "0xf9e2af";
-            blue = "0x89b4fa";
-            magenta = "0xf5c2e7";
-            cyan = "0x94e2d5";
-            white = "0xbac2de";
-          };
-        };
-      };
-    };
 
 }

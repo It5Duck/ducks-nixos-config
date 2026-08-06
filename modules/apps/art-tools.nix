@@ -1,13 +1,12 @@
 { config, pkgs, ... }:
 
 {
-  # 1. Main Art Applications
   environment.systemPackages = with pkgs; [
     krita
     gimp
     inkscape
+    pixieditor
 
-    # Optional: pure ref (reference image viewer) or blender often go here
     blender
   ];
 

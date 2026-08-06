@@ -6,6 +6,8 @@
     defaultEditor = false;
     viAlias = true;
     vimAlias = true;
+    withRuby = false;
+    withPython3 = false;
 
     # 1. Install Plugins
     plugins = with pkgs.vimPlugins; [
@@ -32,7 +34,7 @@
     ];
 
     # 2. Lua Configuration
-    extraLuaConfig = ''
+    initLua = ''
       local orig_notify = vim.notify
       vim.notify = function(msg, level, opts)
         if msg and msg:find("require%('lspconfig'%)") and msg:find("deprecated") then

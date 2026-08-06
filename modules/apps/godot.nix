@@ -1,7 +1,7 @@
 { pkgs, ... }:
 {
   environment.systemPackages = with pkgs; [
-    godotPackages_4_5.godot# The main engine
+    godot# The main engine
     vulkan-tools # Graphics debugging
     cmake # For compiling projects
     pkg-config

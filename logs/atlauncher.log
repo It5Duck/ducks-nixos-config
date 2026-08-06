@@ -1,0 +1,173 @@
+18:35:03.160 [ATL-Logging-Thread] INFO  - Organising filesystem
+
+18:35:03.234 [ATL-Logging-Thread] INFO  - ATLauncher Version: 3.4.38.2 [b6f3b1ac61b9be9f3d4573d01dc291077f7ad130]
+
+18:35:03.235 [ATL-Logging-Thread] INFO  - App Arguments: ["--working-dir","**USERSDIR**","--no-launcher-update"]
+
+18:35:03.235 [ATL-Logging-Thread] INFO  - JVM Arguments: []
+
+18:35:03.236 [ATL-Logging-Thread] INFO  - Java Version: Java 21 (21.0.9)
+
+18:35:03.236 [ATL-Logging-Thread] INFO  - Java Path: /nix/store/65qpdkc33j5wqzxvz8c23zhgms8hl35y-openjdk-21.0.9+10/lib/openjdk
+
+18:35:03.237 [ATL-Logging-Thread] INFO  - 64 Bit Java: true
+
+18:35:03.237 [ATL-Logging-Thread] INFO  - RAM Available: 15862MB
+
+18:35:03.238 [ATL-Logging-Thread] INFO  - Launcher Directory: **USERSDIR**
+
+18:35:03.275 [ATL-Logging-Thread] INFO  - GPU: unknown (unknown) unknown 0MB VRAM
+
+18:35:03.348 [ATL-Logging-Thread] INFO  - CPU: Intel(R) Core(TM) i7-10700F CPU @ 2.90GHz 8 cores/16 threads
+
+18:35:03.349 [ATL-Logging-Thread] INFO  - Operating System: NixOS (25.11 (Xantusia) build 6.12.58)
+
+18:35:03.350 [ATL-Logging-Thread] INFO  - Bitness: 64
+
+18:35:03.351 [ATL-Logging-Thread] INFO  - Uptime: 11100
+
+18:35:03.353 [ATL-Logging-Thread] INFO  - Manufacturer: GNU/Linux
+
+18:35:03.354 [ATL-Logging-Thread] INFO  - Showing splash screen and loading everything
+
+18:35:03.355 [ATL-Logging-Thread] INFO  - Checking for updated files!
+
+18:35:06.734 [ATL-Logging-Thread] INFO  - Finished downloading updated files!
+
+18:35:10.950 [ATL-Logging-Thread] INFO  - Launcher finished loading everything
+
+18:35:10.951 [ATL-Logging-Thread] WARN  - Launcher not setup. Loading Setup Dialog
+
+18:35:11.662 [ATL-Logging-Thread] ERROR - Error on GraphQL query
+
+18:35:11.663 [ATL-Logging-Thread] ERROR - com.apollographql.apollo.exception.ApolloHttpException: HTTP 403 Forbidden
+
+18:35:11.663 [ATL-Logging-Thread] ERROR - 	at com.apollographql.apollo.internal.interceptor.ApolloParseInterceptor.parse(ApolloParseInterceptor.java:108)
+
+18:35:11.664 [ATL-Logging-Thread] ERROR - 	at com.apollographql.apollo.internal.interceptor.ApolloParseInterceptor$1.onResponse(ApolloParseInterceptor.java:53)
+
+18:35:11.665 [ATL-Logging-Thread] ERROR - 	at com.apollographql.apollo.internal.interceptor.ApolloServerInterceptor$executeHttpCall$1.onResponse(ApolloServerInterceptor.kt:114)
+
+18:35:11.667 [ATL-Logging-Thread] ERROR - 	at okhttp3.internal.connection.RealCall$AsyncCall.run(RealCall.kt:519)
+
+18:35:11.667 [ATL-Logging-Thread] ERROR - 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+
+18:35:11.668 [ATL-Logging-Thread] ERROR - 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+
+18:35:11.669 [ATL-Logging-Thread] ERROR - 	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+18:35:11.670 [ATL-Logging-Thread] ERROR - com.apollographql.apollo.exception.ApolloHttpException: HTTP 403 Forbidden
+	at com.apollographql.apollo.internal.interceptor.ApolloParseInterceptor.parse(ApolloParseInterceptor.java:108)
+	at com.apollographql.apollo.internal.interceptor.ApolloParseInterceptor$1.onResponse(ApolloParseInterceptor.java:53)
+	at com.apollographql.apollo.internal.interceptor.ApolloServerInterceptor$executeHttpCall$1.onResponse(ApolloServerInterceptor.kt:114)
+	at okhttp3.internal.connection.RealCall$AsyncCall.run(RealCall.kt:519)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+18:35:13.089 [ATL-Logging-Thread] INFO  - Launcher opening
+
+18:35:13.089 [ATL-Logging-Thread] INFO  - Made By Bob*
+
+18:35:13.089 [ATL-Logging-Thread] INFO  - *(Not Actually)
+
+18:35:13.090 [ATL-Logging-Thread] INFO  - Setting up Bottom Bar
+
+18:35:13.110 [ATL-Logging-Thread] INFO  - Finished Setting up Bottom Bar
+
+18:35:13.110 [ATL-Logging-Thread] INFO  - Setting up Tabs
+
+18:35:13.323 [ATL-Logging-Thread] INFO  - Finished Setting up Tabs
+
+18:35:13.329 [ATL-Logging-Thread] INFO  - Showing Launcher
+
+18:35:32.146 [ATL-Logging-Thread] ERROR - Error on GraphQL query
+
+18:35:32.147 [ATL-Logging-Thread] ERROR - com.apollographql.apollo.exception.ApolloHttpException: HTTP 403 Forbidden
+
+18:35:32.148 [ATL-Logging-Thread] ERROR - 	at com.apollographql.apollo.internal.interceptor.ApolloParseInterceptor.parse(ApolloParseInterceptor.java:108)
+
+18:35:32.148 [ATL-Logging-Thread] ERROR - 	at com.apollographql.apollo.internal.interceptor.ApolloParseInterceptor$1.onResponse(ApolloParseInterceptor.java:53)
+
+18:35:32.149 [ATL-Logging-Thread] ERROR - 	at com.apollographql.apollo.internal.interceptor.ApolloServerInterceptor$executeHttpCall$1.onResponse(ApolloServerInterceptor.kt:114)
+
+18:35:32.150 [ATL-Logging-Thread] ERROR - 	at okhttp3.internal.connection.RealCall$AsyncCall.run(RealCall.kt:519)
+
+18:35:32.151 [ATL-Logging-Thread] ERROR - 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+
+18:35:32.151 [ATL-Logging-Thread] ERROR - 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+
+18:35:32.152 [ATL-Logging-Thread] ERROR - 	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+18:35:32.153 [ATL-Logging-Thread] ERROR - com.apollographql.apollo.exception.ApolloHttpException: HTTP 403 Forbidden
+	at com.apollographql.apollo.internal.interceptor.ApolloParseInterceptor.parse(ApolloParseInterceptor.java:108)
+	at com.apollographql.apollo.internal.interceptor.ApolloParseInterceptor$1.onResponse(ApolloParseInterceptor.java:53)
+	at com.apollographql.apollo.internal.interceptor.ApolloServerInterceptor$executeHttpCall$1.onResponse(ApolloServerInterceptor.kt:114)
+	at okhttp3.internal.connection.RealCall$AsyncCall.run(RealCall.kt:519)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+18:35:38.328 [ATL-Logging-Thread] WARN  - httpscdnmodrinthcomdata5FFgwNNPe7f9ee2e9d361623847853fe2ddce42f519ee64fpng (of size 4891) hash didn't match, but we're ignoring failures, so continuing
+
+18:35:38.333 [ATL-Logging-Thread] WARN  - httpscdnmodrinthcomdataJkb29YJU581ecf54530972afb18a04660afd820f2f24f6c7png (of size 4758) hash didn't match, but we're ignoring failures, so continuing
+
+18:35:38.485 [ATL-Logging-Thread] WARN  - httpscdnmodrinthcomdatach7UHY2Jcf0150ba8d6c01144974709a27b23bba93c0fc9epng (of size 2407) hash didn't match, but we're ignoring failures, so continuing
+
+18:35:38.514 [ATL-Logging-Thread] WARN  - httpscdnmodrinthcomdataC9FChyZ3b4391701477ebf0f75458de085ce5c7deb6af199png (of size 3124) hash didn't match, but we're ignoring failures, so continuing
+
+18:35:38.515 [ATL-Logging-Thread] WARN  - httpscdnmodrinthcomdatafgUCZ5nU11dcbe1c82b94f810c6c612a51f91e24cdc4e4c1png (of size 477) hash didn't match, but we're ignoring failures, so continuing
+
+18:35:38.517 [ATL-Logging-Thread] WARN  - httpscdnmodrinthcomdatai4XHCd7Q08f0c63df56b34270bc77d39fa8e448de20b7c05png (of size 2183) hash didn't match, but we're ignoring failures, so continuing
+
+18:35:50.470 [ATL-Logging-Thread] ERROR - Error fetching loading versions
+
+18:35:50.471 [ATL-Logging-Thread] ERROR - com.apollographql.apollo.exception.ApolloHttpException: HTTP 403 Forbidden
+
+18:35:50.471 [ATL-Logging-Thread] ERROR - 	at com.apollographql.apollo.internal.interceptor.ApolloParseInterceptor.parse(ApolloParseInterceptor.java:108)
+
+18:35:50.471 [ATL-Logging-Thread] ERROR - 	at com.apollographql.apollo.internal.interceptor.ApolloParseInterceptor$1.onResponse(ApolloParseInterceptor.java:53)
+
+18:35:50.472 [ATL-Logging-Thread] ERROR - 	at com.apollographql.apollo.internal.interceptor.ApolloServerInterceptor$executeHttpCall$1.onResponse(ApolloServerInterceptor.kt:114)
+
+18:35:50.473 [ATL-Logging-Thread] ERROR - 	at okhttp3.internal.connection.RealCall$AsyncCall.run(RealCall.kt:519)
+
+18:35:50.473 [ATL-Logging-Thread] ERROR - 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+
+18:35:50.473 [ATL-Logging-Thread] ERROR - 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+
+18:35:50.474 [ATL-Logging-Thread] ERROR - 	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+18:35:50.475 [ATL-Logging-Thread] ERROR - com.apollographql.apollo.exception.ApolloHttpException: HTTP 403 Forbidden
+	at com.apollographql.apollo.internal.interceptor.ApolloParseInterceptor.parse(ApolloParseInterceptor.java:108)
+	at com.apollographql.apollo.internal.interceptor.ApolloParseInterceptor$1.onResponse(ApolloParseInterceptor.java:53)
+	at com.apollographql.apollo.internal.interceptor.ApolloServerInterceptor$executeHttpCall$1.onResponse(ApolloServerInterceptor.kt:114)
+	at okhttp3.internal.connection.RealCall$AsyncCall.run(RealCall.kt:519)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+18:36:56.921 [ATL-Logging-Thread] INFO  - Added Microsoft Account ItsDuck
+
+18:36:56.922 [ATL-Logging-Thread] INFO  - Changed account to ItsDuck
+
+18:36:56.928 [ATL-Logging-Thread] INFO  - Downloading skin for ItsDuck
+
+18:37:16.997 [ATL-Logging-Thread] INFO  - Started install of Minecraft version 26.1.2
+
+18:37:16.997 [ATL-Logging-Thread] INFO  - Using loader version Error Getting Versions
+
+18:38:56.348 [ATL-Logging-Thread] INFO  - Started install of Minecraft version 26.1.2
+
+18:38:56.348 [ATL-Logging-Thread] INFO  - Using loader version Error Getting Versions
+
+18:41:10.127 [ATL-Logging-Thread] WARN  - httpscdnmodrinthcomdataKmiWHzQ462f2e3a020f761f275f0a7f3ebca3327576edb4cpng (of size 503) hash didn't match, but we're ignoring failures, so continuing
+
+18:41:10.160 [ATL-Logging-Thread] WARN  - httpscdnmodrinthcomdatauPkIzDYf2c4d4aa2b3293825ac07e1bdcba46e2beba4142djpeg (of size 1569) hash didn't match, but we're ignoring failures, so continuing
+
+18:41:10.162 [ATL-Logging-Thread] WARN  - httpscdnmodrinthcomdatamHMxXbIue7f9ee2e9d361623847853fe2ddce42f519ee64fpng (of size 4891) hash didn't match, but we're ignoring failures, so continuing
+
+18:41:10.207 [ATL-Logging-Thread] WARN  - httpscdnmodrinthcomdatag9O0WaGR18e9ae214e1ca1bd8874abbcf6784948e224e1e8png (of size 3414) hash didn't match, but we're ignoring failures, so continuing
+
+18:41:10.211 [ATL-Logging-Thread] WARN  - httpscdnmodrinthcomdata7ude6Ebx5b2749696902a30aa54d0c0b30b8405fd8d52fb5png (of size 4111) hash didn't match, but we're ignoring failures, so continuing
+
